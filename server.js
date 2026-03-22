@@ -24,6 +24,10 @@ const ai = new GoogleGenAI({
 // RATE LIMIT CONTROL
 let lastCallTime = 0;
 
+app.get("/", (req, res) => {
+    res.send("🚀Mindsync API is running!");
+});
+
 // ROUTE
 app.post("/chat", async (req, res) => {
   try {
